@@ -425,8 +425,7 @@ export default function App() {
               <p className="text-[11px] text-sky-300/80 mt-0.5">Meditação, Mindfulness &amp; Sono</p>
             </div>
           </button>
-
-                    <div className="flex items-center gap-2">
+           <div className="flex items-center gap-2">
             <button
               onClick={() => setShowMixer(true)}
               className={
@@ -441,7 +440,9 @@ export default function App() {
               {sleepRemainingSec > 0 && (
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
                   {formatTime(sleepRemainingSec)}
-             <button
+                </span>
+              )}
+            </button>
               onClick={() => setShowMixer(true)}
               className={
                 'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
