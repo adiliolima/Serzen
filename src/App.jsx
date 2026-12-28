@@ -445,16 +445,16 @@ export default function App() {
               {sleepRemainingSec > 0 && (
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
                   {formatTime(sleepRemainingSec)}
-                              <button
-                onClick={() => setShowMixer(true)}
-                className={
-                  'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
-                  (activeAmbient
-                    ? 'bg-sky-500/15 border-[#38bdf8]/50 text-[#38bdf8]'
-                    : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40')
-                }
-              >
-                <SlidersHorizontal className="w-4 h-4" />
+             <button
+              onClick={() => setShowMixer(true)}
+              className={
+                'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
+                (activeAmbient
+                  ? 'bg-sky-500/15 border-[#38bdf8]/50 text-[#38bdf8]'
+                  : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40')
+              }
+            >
+              <SlidersHorizontal className="w-4 h-4" />
                 <span className="hidden sm:inline">Sons &amp; Sono</span>
                 {sleepRemainingSec > 0 && (
                    <span className="text-[10px] px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
