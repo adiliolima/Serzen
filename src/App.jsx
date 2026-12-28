@@ -327,11 +327,11 @@ export default function App() {
     }, 1000);
     return () => clearInterval(id);
   }, [isPlaying, activeTrack, pauseRemainingSec, currentStepIdx, speakText]);
-        }
+         }
         return prev - 1;
-      });
-    }, 1000);
-    return () => clearInterval(id);
+        });
+       }, 1000);
+   return () => clearInterval(id);
   }, [sleepTimerMin, sleepRemainingSec, ambientVolume, isMuted, stopAmbient, stopSpeech, showToast]);
 
   const currentFolder = useMemo(
