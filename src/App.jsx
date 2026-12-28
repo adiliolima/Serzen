@@ -135,7 +135,8 @@ function SerZenLogo({ className = 'w-10 h-10' }) {
 function formatTime(sec) {
   const m = Math.floor(sec / 60);
   const s = Math.floor(sec % 60);
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+}
 
 
 // ============================================================================
