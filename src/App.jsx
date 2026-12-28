@@ -445,20 +445,34 @@ export default function App() {
               {sleepRemainingSec > 0 && (
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
                   {formatTime(sleepRemainingSec)}
-                </span>
-              )}
-            </button>
+                              <button
+                onClick={() => setShowMixer(true)}
+                className={
+                  'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
+                  (activeAmbient
+                    ? 'bg-sky-500/15 border-[#38bdf8]/50 text-[#38bdf8]'
+                    : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40')
+                }
+              >
+                <SlidersHorizontal className="w-4 h-4" />
+                <span className="hidden sm:inline">Sons &amp; Sono</span>
+                {sleepRemainingSec > 0 && (
+                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300">
+                    {formatTime(sleepRemainingSec)}
+                  </span>
+                )}
+              </button>
 
-            <button
-              onClick={() => setShowProfile(true)}
-              className="px-3 py-2 rounded-xl bg-[#111c33] border border-[#1e2f4f] hover:border-[#38bdf8]/40 text-xs font-medium text-slate-200 flex items-center gap-2 transition"
-            >
-              <User className="w-4 h-4 text-[#60a5fa]" />
-              <span className="hidden sm:inline">Perfil &amp; Voz</span>
-            </button>
+              <button
+                onClick={() => setShowProfile(true)}
+                className="px-3 py-2 rounded-xl bg-[#111c33] border border-[#1e2f4f] hover:border-[#38bdf8]/40 text-xs font-medium text-slate-200 flex items-center gap-2 transition"
+              >
+                <User className="w-4 h-4 text-[#60a5fa]" />
+                <span className="hidden sm:inline">Perfil &amp; Voz</span>
+              </button>
+            </div>
           </div>
-        </div>
-      </header>
+        </header>
 
       {/* CONTEÚDO PRINCIPAL */}
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 pb-28">
