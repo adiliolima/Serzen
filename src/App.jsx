@@ -426,18 +426,14 @@ export default function App() {
             </div>
           </button>
 
-          <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2">
             <button
               onClick={() => setShowMixer(true)}
-          className={
-  'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
-  (activeAmbient
-    ? 'bg-sky-500/15 border-[#38bdf8]/50 text-[#38bdf8]'
-    : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40')
-}
-            activeAmbient
+              className={
+                'px-3 py-2 rounded-xl border text-xs font-medium flex items-center gap-2 transition ' +
+                (activeAmbient
                   ? 'bg-sky-500/15 border-[#38bdf8]/50 text-[#38bdf8]'
-                  : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40'
+                  : 'bg-[#111c33] border-[#1e2f4f] text-slate-200 hover:border-[#38bdf8]/40')
               }
             >
               <SlidersHorizontal className="w-4 h-4" />
