@@ -425,7 +425,7 @@ export default function App() {
               <p className="text-[11px] text-sky-300/80 mt-0.5">Meditação, Mindfulness &amp; Sono</p>
             </div>
           </button>
-                     <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2">
             <button
               onClick={() => setShowMixer(true)}
               className={
